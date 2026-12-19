@@ -13,5 +13,6 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "wallets:read"
+  "scope": "wallets:read",
+  "application_type": "native"
 }
